@@ -168,13 +168,19 @@ MIT License. See [LICENSE](LICENSE).
 
 Lokale Linux-Sitzungen zeigen den echten Benutzer, den kurzen Hostnamen des ATLAS-Containers und das aktuelle Verzeichnis, etwa `root@container:/config#`. `#` kennzeichnet root, `$` normale Benutzer; das Home-Verzeichnis erscheint wie üblich als `~`. Die feste Beschriftung „atlas“ entfällt. Ausgewählte Oh-My-Posh-Themes und SSH-Zielsysteme behalten ihren eigenen Prompt. Gespeicherte Einstellungen und Zugangstokens bleiben erhalten. Das Container-Dateisystem und seine Freigaben werden dadurch nicht erweitert.
 
+Praxistest **29.11.2026, .193 / HA 2026.11.3 (Port 80)**: Das reguläre App-Update auf 0.1.337 und ein zusätzlicher App-Neustart sind geprüft. Benutzer und Container-Hostname stimmen mit `id` und `hostname` überein; der sichtbare Prompt folgt dem Wechsel zwischen `/` und `/config`. Vorherige Vollsicherung und Einstellungen bleiben erhalten.
+
 ### Standard terminal prompt from App 0.1.337
 
 Local Linux sessions show the actual user, the ATLAS container's short hostname and the current directory, such as `root@container:/config#`. `#` identifies root, `$` other users; the home directory appears as `~`. The fixed “atlas” label is removed. Selected Oh My Posh themes and remote SSH systems retain their own prompt. Saved settings and access tokens are preserved. Container filesystem access and mounts are unchanged.
 
+Live test **2026-11-29, .193 / HA 2026.11.3 (port 80)**: The regular App update to 0.1.337 and a further App restart passed. User and container hostname match `id` and `hostname`; the visible prompt follows directory changes between `/` and `/config`. The prior full backup and existing settings are retained.
+
 ### Invite standard du terminal à partir de l’App 0.1.337
 
 Les sessions Linux locales affichent l’utilisateur réel, le nom court du conteneur ATLAS et le répertoire courant, par exemple `root@container:/config#`. `#` indique root, `$` les autres utilisateurs ; le répertoire personnel apparaît sous la forme `~`. Le libellé fixe « atlas » disparaît. Les thèmes Oh My Posh sélectionnés et les systèmes SSH distants conservent leur propre invite. Les réglages et jetons enregistrés sont conservés. Les accès au système de fichiers du conteneur et les montages restent inchangés.
+
+Test réel **29/11/2026, .193 / HA 2026.11.3 (port 80)** : la mise à jour normale de l’App vers 0.1.337 et un redémarrage supplémentaire ont réussi. L’utilisateur et le nom du conteneur correspondent à `id` et `hostname` ; l’invite suit les changements entre `/` et `/config`. La sauvegarde complète préalable et les réglages existants sont conservés.
 
 Terminal 0.1.11, File Studio 0.1.53, Icon Library 0.1.10 and Icon Studio 0.1.18 share a compact full-width shell: Auto/Light/Dark theme controls, Plugin Hub and DE/EN/FR on the right. Existing settings are preserved. File Studio can hide its tree and file list independently; an explicitly saved width limit remains respected.
 
