@@ -75,3 +75,31 @@ with an explicit app slug; all six YAML blocks use the stable launcher URL.
 The source release and App repository are published with ZIP assets. The DE/EN/FR
 frontend/plugin guides are published on both documentation domains. The retained
 test dashboard points to Icon Library. No production-system settings were changed.
+
+## Subsequent authorized production migration on .197
+
+On 2026-11-29 the user explicitly authorized installation and URL migration on
+.197, HA 2026.11.3 on port 8123, after updating ATLAS App to 0.1.336.
+A new local full backup completed and was checked: 7.46 GB, ID 16decaf0,
+2026-11-29 17:20 Europe/Berlin; HA, all 29 apps, media, share and SSL included.
+Rollback URLs and non-secret UI preferences are also retained locally.
+
+ATLAS Runtime 0.1.307 was installed through Marketplace from release v0.1.336,
+configured for the existing runtime, and HA was restarted. Only the URL fields
+of the four existing Webpage dashboards were changed: ATLAS Icon Bibliothek,
+ATLAS Icon Studio, ATLAS Studio (File Studio) and ATLAS Terminal. Names, paths,
+icons, access permissions, visibility and sidebar group configuration were kept.
+
+All four launches passed after independent page loads. Icon Library opened
+without first visiting the main ATLAS App after the HA restart, resolving the
+old 401, and loaded 7,447 MDI icons. Existing Icon Studio settings and three
+icons remained. File Studio preferences were compared and its 311/302 px pane
+widths restored through UI controls. Terminal font size was restored to 19 px;
+the existing access token was transferred between browser origins only after
+explicit user approval, without disclosing or recording it. Both were verified
+after reload. No shell session or command was run, and no forced live session
+expiry is claimed. Temporary comparison/installation tabs were closed.
+
+README DE/EN and the DE/EN/FR frontend/plugin guides record this additional
+test separately from the earlier six-plugin .193 qualification. This is a
+documentation-only update; package and integration versions stay unchanged.
