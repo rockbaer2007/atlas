@@ -164,6 +164,18 @@ MIT License. See [LICENSE](LICENSE).
 
 ## Shared plugin layout
 
+### Standard-Terminalprompt ab App 0.1.337
+
+Lokale Linux-Sitzungen zeigen den echten Benutzer, den kurzen Hostnamen des ATLAS-Containers und das aktuelle Verzeichnis, etwa `root@container:/config#`. `#` kennzeichnet root, `$` normale Benutzer; das Home-Verzeichnis erscheint wie üblich als `~`. Die feste Beschriftung „atlas“ entfällt. Ausgewählte Oh-My-Posh-Themes und SSH-Zielsysteme behalten ihren eigenen Prompt. Gespeicherte Einstellungen und Zugangstokens bleiben erhalten. Das Container-Dateisystem und seine Freigaben werden dadurch nicht erweitert.
+
+### Standard terminal prompt from App 0.1.337
+
+Local Linux sessions show the actual user, the ATLAS container's short hostname and the current directory, such as `root@container:/config#`. `#` identifies root, `$` other users; the home directory appears as `~`. The fixed “atlas” label is removed. Selected Oh My Posh themes and remote SSH systems retain their own prompt. Saved settings and access tokens are preserved. Container filesystem access and mounts are unchanged.
+
+### Invite standard du terminal à partir de l’App 0.1.337
+
+Les sessions Linux locales affichent l’utilisateur réel, le nom court du conteneur ATLAS et le répertoire courant, par exemple `root@container:/config#`. `#` indique root, `$` les autres utilisateurs ; le répertoire personnel apparaît sous la forme `~`. Le libellé fixe « atlas » disparaît. Les thèmes Oh My Posh sélectionnés et les systèmes SSH distants conservent leur propre invite. Les réglages et jetons enregistrés sont conservés. Les accès au système de fichiers du conteneur et les montages restent inchangés.
+
 Terminal 0.1.11, File Studio 0.1.53, Icon Library 0.1.10 and Icon Studio 0.1.18 share a compact full-width shell: Auto/Light/Dark theme controls, Plugin Hub and DE/EN/FR on the right. Existing settings are preserved. File Studio can hide its tree and file list independently; an explicitly saved width limit remains respected.
 
 Icon Library defaults to “All available HA icon sets” and searches bundled MDI, saved collections, supported static files in approved `/config/www/` paths and reachable HA adapters offering an icon list. Icon set, search and source fields sit side by side on larger screens. Sets without a list or inaccessible from this window cannot be discovered automatically. Clicking copies the complete icon code. Local HTTP pages use a copy fallback; if the browser blocks both methods, the selected code is offered for manual copying.

@@ -6,6 +6,8 @@ The format is based on **Keep a Changelog** and the project adheres to **Semanti
 
 ## [Unreleased]
 
+- App0.1.337: replace the fixed local terminal label with the real Linux user, hostname and current directory; preserve Oh My Posh, SSH prompts and existing settings.
+
 - App0.1.328: isolate shared Editor drafts per tab, keep reload/duplicated-tab recovery sources separate, expose explicit draft selection in DE/EN/FR and preserve the legacy shared draft without rewriting it. Report local save failures instead of silently losing recovery state.
 
 - App0.1.327: keep Cancel stationary when worker progress changes and the Apply action becomes available.

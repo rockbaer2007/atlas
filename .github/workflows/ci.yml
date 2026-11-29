@@ -17,6 +17,7 @@ jobs:
       - run: pnpm build
       - run: pnpm test:app
       - run: pnpm test:frontend
+      - run: pnpm test:terminal
       - run: pnpm test:linux
       - run: pnpm linux:prepare
 
