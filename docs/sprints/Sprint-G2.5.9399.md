@@ -60,3 +60,18 @@ automated native-API contract tests; a forced live session expiry is not claimed
   publication are tracked separately in ugso-opensource-docs.
 
 Standalone plugin source repositories and versions are unchanged by this sprint.
+
+## Regular release update on .193
+
+After publication, HA's normal app update offered 0.1.336. Its optional backup
+of 0.1.335 was enabled in addition to the earlier full backup. HA completed the
+container build/update and shows installed/latest 0.1.336. The runtime API
+reports version 0.1.336 and status ok. All six plugin starts were repeated
+successfully with that installed release, without terminal commands or project
+writes. Shared plugin-management and project snapshots still compare equal to
+the original pre-test snapshots. The Admin sidebar dialog was separately checked
+with an explicit app slug; all six YAML blocks use the stable launcher URL.
+
+The source release and App repository are published with ZIP assets. The DE/EN/FR
+frontend/plugin guides are published on both documentation domains. The retained
+test dashboard points to Icon Library. No production-system settings were changed.
